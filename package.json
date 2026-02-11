@@ -1,0 +1,25 @@
+{
+  "name": "ezra-booking-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation for Ezra booking flow testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "install:deps": "npm install @playwright/test",
+    "setup": "npm install && npx playwright install"
+  },
+  "keywords": ["playwright", "automation", "testing", "healthcare", "booking"],
+  "author": "Ezra QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
